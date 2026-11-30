@@ -69545,7 +69545,7 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "8",
         "Superficie": "",
-        "Estado": "Reserva de propietario",
+        "Estado": "Reserva",
         "Cuota": "850.000",
         "Total": "110.500.000",
         "Descuento": "50%",
