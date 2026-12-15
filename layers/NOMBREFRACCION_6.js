@@ -403,5 +403,13 @@ var json_NOMBREFRACCION_6 = {
         coordinates: [-57.441259817964891, -25.181996744211162],
       },
     },
+    {
+      type: "Feature",
+      properties: { NAME: "58- RESIDENCIAL CUMBRES DEL SOL" },
+      geometry: {
+        type: "Point",
+        coordinates: [-57.26726156339599, -25.156900454384843],
+      },
+    },
   ],
 };

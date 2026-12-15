@@ -428,5 +428,13 @@ var json_FRACCION_5 = {
         coordinates: [-57.441259817964891, -25.181996744211162],
       },
     },
+    {
+      type: "Feature",
+      properties: { FRACCION: "58" },
+      geometry: {
+        type: "Point",
+        coordinates: [-57.26726156339599, -25.156900454384843],
+      },
+    },
   ],
 };
