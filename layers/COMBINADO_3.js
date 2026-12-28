@@ -77948,7 +77948,7 @@ var json_COMBINADO_3 = {
         "Manzana": "6",
         "Lote": "15",
         "Superficie": "399.78",
-        "Estado": "Libre",
+        "Estado": "Reserva",
         "Cuota": "600.000",
         "Total": "78.000.000",
         "Descuento": "50%",
@@ -79549,7 +79549,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "38-8-19",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "19",
         "Superficie": "",
         "Estado": "Vendido",
@@ -80183,7 +80183,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "38-9-14",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "14",
         "Superficie": "425.21",
         "Estado": "Libre",
@@ -80637,7 +80637,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "38-10-10",
-        "Manzana": "10",
+        "Manzana": "11",
         "Lote": "10",
         "Superficie": "647.92",
         "Estado": "Libre",
@@ -81365,7 +81365,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "38-11-16",
-        "Manzana": "11",
+        "Manzana": "12",
         "Lote": "16",
         "Superficie": "",
         "Estado": "Vendido",
@@ -81846,7 +81846,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "38-12-12",
-        "Manzana": "12",
+        "Manzana": "",
         "Lote": "12",
         "Superficie": "360",
         "Estado": "Libre",
@@ -82480,7 +82480,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-1-14",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "14",
         "Superficie": "449.02",
         "Estado": "Vendido",
@@ -83118,7 +83118,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-2-14",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "14",
         "Superficie": "433.78",
         "Estado": "Vendido",
@@ -83752,7 +83752,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-3-14",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "14",
         "Superficie": "363.41",
         "Estado": "Libre",
@@ -84390,7 +84390,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-4-14",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "14",
         "Superficie": "361.06",
         "Estado": "Libre",
@@ -85028,7 +85028,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-5-14",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "14",
         "Superficie": "",
         "Estado": "Vendido",
@@ -85666,7 +85666,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-6-14",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "14",
         "Superficie": "",
         "Estado": "Vendido",
@@ -86124,7 +86124,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-7-10",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "10",
         "Superficie": "",
         "Estado": "Vendido",
@@ -86582,7 +86582,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "39-8-10",
-        "Manzana": "8",
+        "Manzana": "",
         "Lote": "10",
         "Superficie": "",
         "Estado": "Vendido",
@@ -87485,7 +87485,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "40-1-19",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "19",
         "Superficie": "",
         "Estado": "Libre",
@@ -87528,7 +87528,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "40-P-1",
-        "Manzana": "P",
+        "Manzana": "",
         "Lote": "1",
         "Superficie": "",
         "Estado": "Plaza",
@@ -88517,7 +88517,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "40-2-24",
-        "Manzana": "2",
+        "Manzana": "P",
         "Lote": "24",
         "Superficie": "",
         "Estado": "Vendido",
@@ -88979,7 +88979,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-1-10",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "10",
         "Superficie": "639.08",
         "Estado": "Libre",
@@ -89562,7 +89562,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-2-13",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "13",
         "Superficie": "360.72",
         "Estado": "Libre",
@@ -90196,7 +90196,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-3-14",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "14",
         "Superficie": "",
         "Estado": "Reserva de propietario",
@@ -90783,7 +90783,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-4-13",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "13",
         "Superficie": "364.15",
         "Estado": "Libre",
@@ -91491,7 +91491,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-5-16",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "16",
         "Superficie": "360",
         "Estado": "Libre",
@@ -91718,7 +91718,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-6-5",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "5",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -92465,7 +92465,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "41-7-17",
-        "Manzana": "7",
+        "Manzana": "",
         "Lote": "17",
         "Superficie": "360",
         "Estado": "Reserva",
@@ -92680,7 +92680,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-1-5",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "5",
         "Superficie": "",
         "Estado": "Vendido",
@@ -93325,7 +93325,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-2-15",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "15",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -93970,7 +93970,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-3-15",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "15",
         "Superficie": "360",
         "Estado": "Reserva de propietario",
@@ -94615,7 +94615,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-4-15",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "15",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -95217,7 +95217,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-5-14",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "14",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -95819,7 +95819,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-6-14",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "14",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -96378,7 +96378,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-7-13",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "13",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -96937,7 +96937,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-8-13",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "13",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -96980,7 +96980,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "42-9-1",
-        "Manzana": "9",
+        "Manzana": "",
         "Lote": "1",
         "Superficie": "",
         "Estado": "Plaza",
@@ -104883,7 +104883,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "43-1-6",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "6",
         "Superficie": "362.59",
         "Estado": "Vendido",
@@ -105829,7 +105829,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "43-2-21",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "21",
         "Superficie": "360.08",
         "Estado": "Libre",
@@ -106259,7 +106259,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "43-3-10",
-        "Manzana": "3",
+        "Manzana": "",
         "Lote": "10",
         "Superficie": "360.08",
         "Estado": "Vendido",
@@ -111748,7 +111748,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-1-16",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "16",
         "Superficie": "549.2",
         "Estado": "Libre",
@@ -112221,7 +112221,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-2-11",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "11",
         "Superficie": "396.16",
         "Estado": "Libre",
@@ -112909,7 +112909,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-3-16",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "16",
         "Superficie": "367.57",
         "Estado": "Libre",
@@ -113339,7 +113339,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-4-10",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "10",
         "Superficie": "396.16",
         "Estado": "Libre",
@@ -113898,7 +113898,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-5-13",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "13",
         "Superficie": "367.57",
         "Estado": "Anulado",
@@ -114285,7 +114285,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-6-9",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "9",
         "Superficie": "396.16",
         "Estado": "Vendido",
@@ -114973,7 +114973,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-7-16",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "16",
         "Superficie": "367.57",
         "Estado": "Libre",
@@ -115403,7 +115403,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-8-10",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "10",
         "Superficie": "396.16",
         "Estado": "Vendido",
@@ -116091,7 +116091,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-9-16",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "16",
         "Superficie": "367.57",
         "Estado": "Libre",
@@ -116521,7 +116521,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-10-10",
-        "Manzana": "10",
+        "Manzana": "11",
         "Lote": "10",
         "Superficie": "396.16",
         "Estado": "Vendido",
@@ -116822,7 +116822,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-11-10",
-        "Manzana": "11",
+        "Manzana": "12",
         "Lote": "10",
         "Superficie": "367.57",
         "Estado": "Vendido",
@@ -117037,7 +117037,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "44-12-5",
-        "Manzana": "12",
+        "Manzana": "",
         "Lote": "5",
         "Superficie": "495.57",
         "Estado": "Libre",
@@ -117940,7 +117940,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-1-7",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -118241,7 +118241,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-2-7",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -118542,7 +118542,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-3-7",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -118843,7 +118843,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-4-7",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -119144,7 +119144,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-5-7",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -119445,7 +119445,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-6-7",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -119746,7 +119746,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-7-7",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -120047,7 +120047,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-8-7",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Libre",
@@ -120176,7 +120176,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-9-3",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "3",
         "Superficie": "377",
         "Estado": "Libre",
@@ -120522,7 +120522,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-10-7",
-        "Manzana": "10",
+        "Manzana": "11",
         "Lote": "7",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -120608,7 +120608,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "45-11-2",
-        "Manzana": "11",
+        "Manzana": "",
         "Lote": "2",
         "Superficie": "420",
         "Estado": "Libre",
@@ -120913,7 +120913,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "46-1-7",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "7",
         "Superficie": "416,00",
         "Estado": "Libre",
@@ -120999,7 +120999,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "46-2-2",
-        "Manzana": "2",
+        "Manzana": "",
         "Lote": "2",
         "Superficie": "400,00",
         "Estado": "Libre",
@@ -121265,7 +121265,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "47-1-6",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "6",
         "Superficie": "364,00",
         "Estado": "Libre",
@@ -121926,7 +121926,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "47-2-15",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "15",
         "Superficie": "3.664,00",
         "Estado": "Plaza",
@@ -122595,7 +122595,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "47-3-15",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "15",
         "Superficie": "360,00",
         "Estado": "Vendido",
@@ -123244,7 +123244,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "47-4-15",
-        "Manzana": "4",
+        "Manzana": "",
         "Lote": "15",
         "Superficie": "360,00",
         "Estado": "Vendido",
@@ -123557,7 +123557,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "48-1-7",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "7",
         "Superficie": "373,16",
         "Estado": "Vendido",
@@ -124073,7 +124073,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "48-2-12",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "12",
         "Superficie": "572,00",
         "Estado": "Vendido",
@@ -124503,7 +124503,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "48-3-10",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "10",
         "Superficie": "396,00",
         "Estado": "Vendido",
@@ -124933,7 +124933,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "48-4-10",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "10",
         "Superficie": "396,00",
         "Estado": "Vendido",
@@ -124976,7 +124976,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "48-5-1",
-        "Manzana": "5",
+        "Manzana": "",
         "Lote": "1",
         "Superficie": "1.385,19",
         "Estado": "Plaza",
@@ -125449,7 +125449,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-1-11",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "11",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -126309,7 +126309,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-2-20",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "20",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -127169,7 +127169,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-3-20",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "20",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -128029,7 +128029,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-4-20",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "20",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -128330,7 +128330,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-5-7",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "7",
         "Superficie": "360,00",
         "Estado": "Vendido",
@@ -129233,7 +129233,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-6-21",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "21",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -130140,7 +130140,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-7-20",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "20",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -131000,7 +131000,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-8-20",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "20",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -131129,7 +131129,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-9-3",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "3",
         "Superficie": "603,44",
         "Estado": "Libre",
@@ -131430,7 +131430,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-10-7",
-        "Manzana": "10",
+        "Manzana": "11",
         "Lote": "7",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -131731,7 +131731,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-11-6",
-        "Manzana": "11",
+        "Manzana": "12",
         "Lote": "6",
         "Superficie": "360,00",
         "Estado": "Vendido",
@@ -132685,7 +132685,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-12-21",
-        "Manzana": "12",
+        "Manzana": "13",
         "Lote": "21",
         "Superficie": "360,00",
         "Estado": "Libre",
@@ -132853,7 +132853,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-13-4",
-        "Manzana": "13",
+        "Manzana": "14",
         "Lote": "4",
         "Superficie": "606,29",
         "Estado": "Libre",
@@ -133154,7 +133154,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "49-14-7",
-        "Manzana": "14",
+        "Manzana": "",
         "Lote": "7",
         "Superficie": "666,25",
         "Estado": "Vendido",
@@ -133854,7 +133854,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-1-16",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Reserva de propietario",
@@ -134562,7 +134562,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-2-16",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Libre",
@@ -135270,7 +135270,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-3-16",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Libre",
@@ -135978,7 +135978,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-4-16",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Libre",
@@ -136201,7 +136201,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-5-5",
-        "Manzana": "5",
+        "Manzana": "",
         "Lote": "5",
         "Superficie": "360",
         "Estado": "Vendido",
@@ -136901,7 +136901,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-6-16",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Vendido",
@@ -137609,7 +137609,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-7-16",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "16",
         "Superficie": "420",
         "Estado": "Vendido",
@@ -137660,7 +137660,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-5-PLAZA",
-        "Manzana": "",
+        "Manzana": "6",
         "Lote": "",
         "Superficie": "",
         "Estado": "Plaza",
@@ -138133,7 +138133,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "50-8-11",
-        "Manzana": "8",
+        "Manzana": "",
         "Lote": "11",
         "Superficie": "450",
         "Estado": "Libre",
@@ -138567,7 +138567,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "52-1-10",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "10",
         "Superficie": "380.00",
         "Estado": "Vendido",
@@ -138962,7 +138962,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "52-2-9",
-        "Manzana": "2",
+        "Manzana": "",
         "Lote": "9",
         "Superficie": "",
         "Estado": "Vendido",
@@ -139506,7 +139506,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "53-1-12",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "12",
         "Superficie": "360.00",
         "Estado": "Vendido",
@@ -139768,7 +139768,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "53-2-6",
-        "Manzana": "2",
+        "Manzana": "",
         "Lote": "6",
         "Superficie": "",
         "Estado": "Vendido",
@@ -139897,7 +139897,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-5-4",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "4",
         "Superficie": "",
         "Estado": "Vendido",
@@ -140840,7 +140840,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-3-8",
-        "Manzana": "3",
+        "Manzana": "5",
         "Lote": "8",
         "Superficie": "",
         "Estado": "Libre",
@@ -141270,7 +141270,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-6-8",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "8",
         "Superficie": "",
         "Estado": "Vendido",
@@ -141528,7 +141528,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-7-6",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "6",
         "Superficie": "",
         "Estado": "Libre",
@@ -142216,7 +142216,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-8-16",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "16",
         "Superficie": "",
         "Estado": "Reserva de propietario",
@@ -143162,7 +143162,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-9-22",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "22",
         "Superficie": "",
         "Estado": "Libre",
@@ -144108,7 +144108,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-10-22",
-        "Manzana": "10",
+        "Manzana": "11",
         "Lote": "22",
         "Superficie": "",
         "Estado": "Libre",
@@ -145570,7 +145570,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-11-34",
-        "Manzana": "11",
+        "Manzana": "12",
         "Lote": "34",
         "Superficie": "",
         "Estado": "Reserva de propietario",
@@ -146516,7 +146516,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "54-12-22",
-        "Manzana": "12",
+        "Manzana": "",
         "Lote": "22",
         "Superficie": "",
         "Estado": "Vendido",
@@ -146645,7 +146645,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-1-3",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "3",
         "Superficie": "",
         "Estado": "Vendido",
@@ -146989,7 +146989,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-2-8",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "8",
         "Superficie": "",
         "Estado": "Libre",
@@ -147204,7 +147204,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-3-5",
-        "Manzana": "3",
+        "Manzana": "6",
         "Lote": "5",
         "Superficie": "",
         "Estado": "Vendido",
@@ -149982,7 +149982,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-6-18",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "18",
         "Superficie": "",
         "Estado": "Vendido",
@@ -150770,7 +150770,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-7-18",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "18",
         "Superficie": "",
         "Estado": "Libre",
@@ -151427,7 +151427,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-8-15",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "15",
         "Superficie": "",
         "Estado": "Vendido",
@@ -151558,7 +151558,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "55-9-3",
-        "Manzana": "9",
+        "Manzana": "",
         "Lote": "3",
         "Superficie": "",
         "Estado": "Libre",
@@ -156118,7 +156118,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "57-1-17",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "17",
         "Superficie": "375,68",
         "Estado": "Vendido",
@@ -156333,7 +156333,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "57-2-5",
-        "Manzana": "2",
+        "Manzana": "",
         "Lote": "5",
         "Superficie": "419,43",
         "Estado": "Vendido",
@@ -156634,7 +156634,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-1-7",
-        "Manzana": "1",
+        "Manzana": "2",
         "Lote": "7",
         "Superficie": "479,69",
         "Estado": "Libre",
@@ -157107,7 +157107,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-2-11",
-        "Manzana": "2",
+        "Manzana": "3",
         "Lote": "11",
         "Superficie": "360,",
         "Estado": "Reserva",
@@ -157408,7 +157408,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-3-7",
-        "Manzana": "3",
+        "Manzana": "4",
         "Lote": "7",
         "Superficie": "453,87",
         "Estado": "Libre",
@@ -157881,7 +157881,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-4-11",
-        "Manzana": "4",
+        "Manzana": "5",
         "Lote": "11",
         "Superficie": "360,",
         "Estado": "Libre",
@@ -158182,7 +158182,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-5-7",
-        "Manzana": "5",
+        "Manzana": "6",
         "Lote": "7",
         "Superficie": "411,21",
         "Estado": "Libre",
@@ -158655,7 +158655,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-6-11",
-        "Manzana": "6",
+        "Manzana": "7",
         "Lote": "11",
         "Superficie": "360,",
         "Estado": "Reserva",
@@ -158956,7 +158956,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-7-7",
-        "Manzana": "7",
+        "Manzana": "8",
         "Lote": "7",
         "Superficie": "360,11",
         "Estado": "Libre",
@@ -159429,7 +159429,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-8-11",
-        "Manzana": "8",
+        "Manzana": "9",
         "Lote": "11",
         "Superficie": "360,",
         "Estado": "Reserva de propietario",
@@ -159601,7 +159601,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-9-4",
-        "Manzana": "9",
+        "Manzana": "10",
         "Lote": "4",
         "Superficie": "368,39",
         "Estado": "Reserva",
@@ -159859,7 +159859,7 @@ var json_COMBINADO_3 = {
       "type": "Feature",
       "properties": {
         "ID": "58-10-6",
-        "Manzana": "10",
+        "Manzana": "",
         "Lote": "6",
         "Superficie": "360,",
         "Estado": "Reserva",
